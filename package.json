@@ -1,0 +1,11 @@
+{
+  "name": "maddie-brennan-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static snapshot of Maddie Brennan's portfolio",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "extract": "node scripts/extract.mjs",
+    "check": "node scripts/check.mjs"
+  }
+}
